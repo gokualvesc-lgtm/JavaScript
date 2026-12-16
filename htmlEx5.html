@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div#area {
+            font: normal 20pt Arial;
+            background: green;
+            color: white;
+            width: 200px;
+            height: 200px;
+            line-height: 200px;
+            text-align: center;
+        }
+
+
+
+    </style>
+</head>
+<body>
+
+    <div id="area" >
+        Interaja
+
+    </div>
+
+    <script>
+        var x1 = document.getElementById("area")
+        x1.addEventListener("click", clicar)
+        x1.addEventListener("mouseenter", entrou)
+        x1.addEventListener("mouseout", saiu)
+
+        function clicar() {
+            
+            x1.innerText = "Clicou"
+            x1.style.background = "red"
+
+        }
+
+        function entrou() {
+            
+            x1.innerText = "Entrou"
+
+        }
+
+        function saiu() {
+           
+            x1.style.background = "green"
+            x1.innerText = "Saiu"
+
+        }
+
+    </script>
+</body>
+</html>

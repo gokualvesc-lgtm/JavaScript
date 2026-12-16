@@ -1,0 +1,31 @@
+body {
+    font: normal 20px Arial;
+    background: rgb(18, 119, 44);
+    color: white;
+}
+
+header {
+    text-align: center;
+}
+section {
+    
+    color: black;
+    margin: auto;
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    height: 300px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.37);
+}
+
+div {
+    text-align: center;
+    padding: 15px;
+}
+
+footer {
+    text-align: center;
+    font-style: italic;
+
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Teste de Velocidade</h1>
+    <input type="number" name="vel1" id="vel1">
+    <input type="button" value="submit" onclick="calcular()">
+
+    <div id="res"></div>
+
+
+    <script>
+        
+        function calcular() {
+            
+            var tx1 = document.getElementById("vel1")
+
+            var n1 = Number(tx1.value)
+
+            var res = document.getElementById("res")
+
+            res.innerHTML = `<p> Sua velocidade atual é de <strong>${n1}KM/s</strong>!`
+            
+            if (n1 > 60) {
+                res.innerHTML += "Você foi <strong>MULTADO</strong> devido alta velocidade!"
+
+           }else {
+                res.innerHTML += "Parabens por dirigir com <strong>CUIDADO</strong>"
+
+           }
+
+
+        }
+
+
+    </script>
+</body>
+</html>
